@@ -1,7 +1,7 @@
 <?php
 
 require_once('recaptchalib.php');
-$privatekey = "6Ld3wAgAAAAAAAOuMfSLE-1WlNHZ8apWNgc0YQ3P";
+$privatekey = "";
 $resp = recaptcha_check_answer ($privatekey,
                                 $_SERVER["REMOTE_ADDR"],
                                 $_POST["recaptcha_challenge_field"],

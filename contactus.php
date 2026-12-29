@@ -70,8 +70,8 @@
 				
 				<?php
 				require_once('recaptchalib.php');
-				$publickey = "6Ld3wAgAAAAAAMJ1iynXvyQj8Xzch9rtiCnDaIHO";
-				$privatekey = "6Ld3wAgAAAAAAAOuMfSLE-1WlNHZ8apWNgc0YQ3P";
+				$publickey = "";
+				$privatekey = "";
 				
 				# the response from reCAPTCHA
 				$resp = null;
