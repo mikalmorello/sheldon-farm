@@ -31,6 +31,7 @@ jobs:
           cp *.html *.txt sitemap.xml favicon.ico shop_online_title.jpg _site/
           cp -r css js Scripts images ie6 _site/
           find _site -iname '*.php*' -delete
+          rm _site/contactus.html # its form no longer sends; the site has no contact page
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
