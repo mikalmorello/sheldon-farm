@@ -28,7 +28,7 @@ jobs:
       - name: Collect the static site (no PHP, backups or old shop copy)
         run: |
           mkdir _site
-          cp *.html _site/
+          cp *.html *.txt sitemap.xml favicon.ico shop_online_title.jpg _site/
           cp -r css js Scripts images ie6 _site/
           find _site -iname '*.php*' -delete
       - uses: actions/upload-pages-artifact@v3
